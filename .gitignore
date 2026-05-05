@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+venv/
+*.pyc
+
+# Data & Models (The heavy stuff)
+data/
+models/
+*.h5
+*.pth
+*.pkl
+
+# Environments & OS
+.env
+.DS_Store
+.vscode/
